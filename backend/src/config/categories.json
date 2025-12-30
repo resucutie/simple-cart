@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "name": "Bakery",
+    "icon": "mdi-baguette",
+    "color": "#f39c12",
+    "items": [
+      {
+        "name": "Bread",
+        "quantity": 2
+      },
+      {
+        "name": "Bagels",
+        "quantity": 1
+      },
+      {
+        "name": "Croissants",
+        "quantity": 1
+      },
+      {
+        "name": "Muffins",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Dairy",
+    "icon": "mdi-cup",
+    "color": "#3498db",
+    "items": [
+      {
+        "name": "Milk",
+        "quantity": 1
+      },
+      {
+        "name": "Cheese",
+        "quantity": 1
+      },
+      {
+        "name": "Yogurt",
+        "quantity": 1
+      },
+      {
+        "name": "Butter",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Produce",
+    "icon": "mdi-food-apple",
+    "color": "#27ae60",
+    "items": [
+      {
+        "name": "Apples",
+        "quantity": 1
+      },
+      {
+        "name": "Bananas",
+        "quantity": 1
+      },
+      {
+        "name": "Lettuce",
+        "quantity": 1
+      },
+      {
+        "name": "Tomatoes",
+        "quantity": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimpleCart</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- <header>
+            <h1>SimpleCart</h1>
+        </header> -->
+        
+        <main>
+            <button id="addBtn" class="add-btn">Add Item</button>
+            
+            <div id="itemsList" class="items-list">
+                <!-- Items will be rendered here -->
+            </div>
+        </main>
+        
+        <!-- Modal for adding items -->
+        <div id="addModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="modalBody">
+                    <!-- Modal content will be dynamically inserted -->
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="api.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
+
